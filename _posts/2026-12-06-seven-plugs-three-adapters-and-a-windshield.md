@@ -3,7 +3,7 @@ title: "Seven plugs, three adapters and a windshield"
 date: 2026-12-06 12:00:00 -0600
 categories: [garage]
 tags: [garage, research]
-description: "Where my HW3 to HW4 research on a 2021 Model S stands, area by area, from the computer's fit, cooling and wiring to what changes under the hood and at every camera. I've marked every claim as fact, supposition or unknown."
+description: "Where my HW3 to HW4 research on a 2021 Model S stands, area by area, from the computer's fit, cooling and wiring to what changes under the hood and at every camera. I've marked which claims are fact, supposition or unknown."
 ---
 
 If you own a 2021 or later Model S or X on HW3 with paid FSD, you've
@@ -21,19 +21,21 @@ need work. My working sheets put an adapter on the Autopilot plugs,
 re-pin the audio plugs, change the computer-end plug on Tesla's
 diagnostics jumper and add a feed jumper of two power wires. My notes
 assume an AP4 Front Controller (a body controller Tesla's Parts Catalog
-marks for Autopilot HW 4 cars) and call for controller re-pins. Tesla's
-connector data shows no HW4 pin for the ultrasonic CAN pair, so I expect
-to lose ultrasonic park assist, though that last part is only a
-supposition. The packaging and cooling problems from August are still
-open, with no mounting plate or coolant lines designed, and the software
-side is unknown. I know the car will need a new windshield, and my
-working sheets assume HW4 cameras on Tesla coax cables.
+marks for Autopilot HW 4 cars) and call for controller re-pins. I know
+HW4 cars have no ultrasonic sensors, and Tesla's connector data shows no
+HW4 pin for the ultrasonic CAN pair, so ultrasonic park assist goes
+away. The packaging and cooling problems from August are still open,
+with no mounting plate or coolant lines designed, and the software side
+is unknown. I know HW4 has its own windshield design, so the car will
+need a new windshield, and my working sheets assume HW4 cameras on Tesla
+coax cables.
 
-Every technical claim carries one of four labels. Fact means I read it
-in Tesla's Electrical Reference, Parts Catalog or service manual, or a
-connector maker's catalog. Supposition means I reasoned it from facts
-and nobody has confirmed it, with the number wherever I have an
-estimate. Unknown means no source I found answers it, and I name the
+When I say I know something, it's my own knowledge and carries no label.
+Every other technical claim carries one of four labels. Fact means I
+read it in Tesla's Electrical Reference, Parts Catalog or service
+manual, or a connector maker's catalog. Supposition means I reasoned it
+from facts and nobody has confirmed it, with the number wherever I have
+an estimate. Unknown means no source I found answers it, and I name the
 test that settles it where there is one. Validated means I've proven it
 on a car myself. Where a table says Plan, it's what my notes and working
 sheets intend to do, and a plan isn't evidence.
@@ -99,12 +101,13 @@ procedures part ways on fasteners, torque and connector layout.
 | Connectors, dash insulator page | 22 | 22 |
 | Studs or connector IDs named | none | none |
 
+I've seen both computers and their designs, and they differ the way I
+described in August. HW4 mounts on a different bolt pattern, and the
+stud that locates an HW3 unit sits about where it would puncture an HW4.
 **Fact.** No car computer page treats a mounting bracket as a separate
-part to swap. **Supposition.** A nut implies a threaded stud, so the
-second HW4 nut suggests one more mount point on an HW4 body. What I
-described in August, a different pattern with the HW3 stud sitting about
-where it would puncture an HW4 unit, still rests on my word alone, since
-the manual's text gives neither the pattern nor the stud position.
+part to swap, and the manual's text gives neither the pattern nor the
+stud position. **Supposition.** A nut implies a threaded stud, so the
+second HW4 nut suggests one more mount point on an HW4 body.
 **Unknown.** I don't know which HW4 torque is right, or whether a
 September 2021 body has that second mount point, and I haven't found a
 test for either. How the unit would be fixed in my car isn't settled,
@@ -192,18 +195,18 @@ for each, since no step names a tool number.
 | 1065131-00-A | KIT, BATTERY COOLANT DRAIN & FILL | Coolant service | Tool list |
 | 1463565-00-A | TOOL, FLEXIBLE FUNNEL | Coolant top off | Tool list |
 
-**Unknown.** I can't say whether the HW3 page lists the same tools.
-**Supposition.** If it does carry fluid port plug 1119171-00-A, the
-ports are probably the same size and style on both units. **Unknown.**
-Tesla's text gives no port position, spacing or hose length, and the
-step photos couldn't be enlarged. I've got nothing that compares the two
-units side by side, so what I described in August, HW3's ports close
-together near the middle and HW4's spread out to the sides, is still
-open. I also don't know whether my car's hoses reach and seal on the HW4
-ports, or whether my Model X unit's coldplate matches a Model S one. No
-Tesla page I read gives the unit's heat load or coolant flow, and I've
-found nothing that says how I'd check any of this. No coolant lines are
-designed, and my working sheets leave them out of scope.
+I've seen both units, and the ports moved the way I described in August,
+with HW3's close together near the middle and HW4's spread out to the
+sides. **Unknown.** I can't say whether the HW3 page lists the same
+tools. **Supposition.** If it does carry fluid port plug 1119171-00-A,
+the ports are probably the same size and style on both units.
+**Unknown.** Tesla's text gives no port position, spacing or hose
+length, and the step photos couldn't be enlarged. I also don't know
+whether my car's hoses reach and seal on the HW4 ports, or whether my
+Model X unit's coldplate matches a Model S one. No Tesla page I read
+gives the unit's heat load or coolant flow, and I've found nothing that
+says how I'd check any of this. No coolant lines are designed, and my
+working sheets leave them out of scope.
 
 ### Wiring
 
@@ -526,9 +529,9 @@ which a May 8, 2026 revision put in place of a partial refill "to avoid
 overheating." **Supposition.** Since only the routine's name mentions
 draining, and both pages plug the hoses over absorbent material, the
 hoses probably still hold coolant when they come off. So the full
-coolant drain I described in August rests on that name alone.
-**Unknown.** The manual doesn't say whether those hoses differ between
-HW3 and HW4 cars.
+coolant drain I wrote about in August is based only on that routine's
+name. **Unknown.** The manual doesn't say whether those hoses differ
+between HW3 and HW4 cars.
 
 The vacuum refill page (code 18300400, flagged DRAFT) gives these
 figures without naming the computer.
@@ -752,16 +755,17 @@ electrically.
 
 ### Windshield
 
-For my car, I know it will need a new windshield, and all of the
-supporting hardware for the rearview mirror, camera pod. **Fact.**
-Tesla's service manual calls those pieces the upper and lower camera
-covers, the triple cam hood, the glare shield and the windshield
-bracket. My catalog searches for camera pod, shroud, camera cover and
-mirror cover found no current Model S row for the windshield cameras
-named camera pod, triple cam hood, camera hood or shroud. **Unknown.** I
-can't say whether either catalog lists one, since result lists stop at
-25 rows and the tricam searches returned no rows, possibly because the
-site was refusing requests.
+I know there's a different front windshield design for HW4. For my car,
+I know it will need a new windshield, and all of the supporting hardware
+for the rearview mirror, camera pod. **Fact.** Tesla's service manual
+calls those pieces the upper and lower camera covers, the triple cam
+hood, the glare shield and the windshield bracket. My catalog searches
+for camera pod, shroud, camera cover and mirror cover found no current
+Model S row for the windshield cameras named camera pod, triple cam
+hood, camera hood or shroud. **Unknown.** I can't say whether either
+catalog lists one, since result lists stop at 25 rows and the tricam
+searches returned no rows, possibly because the site was refusing
+requests.
 
 Tesla's Parts Catalog lists these parts around the windshield, where
 both means the Feb 2021 to May 2025 and the June 2025 Model S catalogs.
@@ -783,15 +787,14 @@ both means the Feb 2021 to May 2025 and the June 2025 Model S catalogs.
 | Milkweed GNSS antenna | 1920001-10-C | $46.00 | Both | The manual pictures HW3 and HW4 antennas without numbers |
 | GNSS antenna | 1599097-00-B | $45.00 | Feb 2021 to May 2025, search row only | The manual pictures HW3 and HW4 antennas without numbers |
 
-**Fact.** No group-page row here has a note line, and Tesla's Model X
-catalogs list the two forward cameras the same way. Among the
-windshield-area procedures in Tesla's service manual, only the forward
-facing bi-camera has HW4 in its title (17221002), and the triple camera
-only comes out as part of the windshield procedures. The bi-camera page
-adds pitch verification and up to 100 miles (160 km) of manual driving
-for self-calibration. **Supposition.** The triple camera 1593803-00-C is
-probably the HW3-era part and the bi-camera 1738125-00-F the HW4 one,
-going by which catalog keeps each and that HW4 title.
+I know the bi-camera is HW4 only and the triple camera is HW3. **Fact.**
+No group-page row here has a note line, and Tesla's Model X catalogs
+list the two forward cameras the same way. Among the windshield-area
+procedures in Tesla's service manual, only the forward facing bi-camera
+has HW4 in its title (17221002), and the triple camera only comes out as
+part of the windshield procedures. The bi-camera page adds pitch
+verification and up to 100 miles (160 km) of manual driving for
+self-calibration.
 
 **Fact.** Tesla's two windshield procedures (10200302 and 10200301)
 never mention HW3, HW4 or camera bracket versions. Both hold the triple
@@ -803,16 +806,12 @@ line, telling technicians to clean the notch too on HW4 vehicles without
 saying what part the notch is on.
 
 **Supposition.** I think that the mount is part of the glass or bonded
-to it. On Tesla's pages alone, the matching screws and torque hint that
-one mount carries either camera, and nothing there changes what I know
-about needing new glass. Tesla listing two numbers each for the mirror
-and both camera covers, and the manual drawing separate HW3 and HW4
-upper covers, partly back up what I know about the mirror and pod
-hardware. **Unknown.** No Tesla page I read says what separates the two
-windshields or ties either one to HW3 or HW4. The test is opening the
-catalog's View Supersession links for 2036840-00-A and 2139465-00-A,
-plus a VIN-specific parts lookup. No page says whether the bi-camera
-seats on my 2021 car's mount either, or how to check.
+to it. Tesla listing two numbers each for the mirror and both camera
+covers, and the manual drawing separate HW3 and HW4 upper covers, partly
+back up what I know about the mirror and pod hardware. **Unknown.** No
+Tesla page I read says whether either windshield, 2036840-00-A or
+2139465-00-A, is the HW4 design. The test is opening the catalog's View
+Supersession links for both, plus a VIN-specific parts lookup.
 
 **Validated.** I've already validated that the Milkweed GPS antenna
 works on the HW3 cars and needs the HW4 glare shield.
@@ -822,19 +821,14 @@ Antenna page of either Model S catalog. Tesla's service manual pictures
 paired HW3 and HW4 GNSS antennas on its antenna page (21320102), each
 held to the glare shield by one screw at 0.8 Nm and 2 retaining tabs.
 
-**Fact.** Tesla's Spanish description of 1610353-99-C reads "Pantalla
-antideslumbrante para tricámara AP3 MSP2, UB", and both shields share
-position 1 on the Feb 2021 to May 2025 Rearview Mirror page.
-**Supposition.** That AP3, with Tesla's Front Controller note lines
-pairing AP3 and Autopilot HW 3, makes 1610353-99-C probably the HW3-era
-shield. I read 1610353-90-D, the one the June 2025 catalog keeps, as the
-HW4 shield my result calls for, though -99-C could just as well be an
-earlier revision of the same part. Tricam in either name doesn't rule
-out HW4, since the manual gives the HW4 bi-camera 3 lens cutouts, one
-with a dummy camera. **Unknown.** Tesla's pages don't say which glare
-shield or antenna number goes with HW4. The test is View Supersession
-for 1610353-99-C, 1920001-10-C and 1599097-00-B, plus a VIN-specific
-parts lookup for the glare shield.
+I know the HW4 glare shield is 1610353-90-D. **Fact.** Tesla's Spanish
+description of the other shield, 1610353-99-C, reads "Pantalla
+antideslumbrante para tricámara AP3 MSP2, UB", and the June 2025 catalog
+keeps only -90-D. Tesla's manual gives the HW4 bi-camera 3 lens cutouts,
+one holding a dummy camera. **Supposition.** That's probably why the HW4
+shield still says tricam in its name. **Unknown.** Tesla's pages don't
+say which antenna number goes with HW4. The test is View Supersession
+for 1920001-10-C and 1599097-00-B.
 
 In Tesla's connector data the windshield cameras and GPS antenna change
 plugs on the 2023 build, and the heater and mirror plugs don't.
@@ -1078,15 +1072,13 @@ enter a coded jack, and I'd put that at about 80%. **Unknown.** The
 double 8 mm plug housing for car X835, X836 and X865 isn't identified,
 and neither is whether two single plugs seat side by side in one.
 
-So, which camera jumper cables does Tesla list for HW4 cars, and where
-did HW3 list them? **Supposition.** I remember HW3 listing camera jumper
-cables under wiring and under car computer. **Fact.** The short answer
-is none that I found, since no jumper row on the searches that loaded
-names a camera or video jumper for a 2021 or later Model S or Model X.
-No Model S or Model X row puts AP3, AP4, HW4 or Hardware 4 beside a
-jumper or camera cable either. Nothing on the pages or searches I read
-adapts HW3 camera coax to an HW4 computer, and no camera or Autopilot
-retrofit kit turned up.
+So, does Tesla list camera jumper cables for HW4 cars? **Fact.** The
+short answer is none that I found, since no jumper row on the searches
+that loaded names a camera or video jumper for a 2021 or later Model S
+or Model X. No Model S or Model X row puts AP3, AP4, HW4 or Hardware 4
+beside a jumper or camera cable either. Nothing on the pages or searches
+I read adapts HW3 camera coax to an HW4 computer, and no camera or
+Autopilot retrofit kit turned up.
 
 **Fact.** The jumper rows turned up in my searches for jumper, jumper
 car computer, coax, car computer, computer and AP ECU, and on Tesla's
@@ -1145,12 +1137,13 @@ rows.
 ## What has no HW4 path
 
 Tesla's connector data shows two things on the 2021 build with no pin to
-land on in the 2023 build. Here's what the data says and what I take
-from it, with no percentage on either supposition.
+land on in the 2023 build. Here's what the data says and what follows
+from it, and I haven't put a percentage on the narrow camera
+supposition.
 
 | What | What Tesla's data shows | What follows | Status |
 |---|---|---|---|
-| Ultrasonic CAN pair, 0.35 mm², car X150-1 and X150-2 | No PARK-ECU-CAN pin on HW4 X149 or HW4 X150 | The sensors have no data path to an HW4 unit, so ultrasonic park assist is lost | Fact for the data, Supposition for what follows |
+| Ultrasonic CAN pair, 0.35 mm², car X150-1 and X150-2 | No PARK-ECU-CAN pin on HW4 X149 or HW4 X150 | HW4 cars have no ultrasonic sensors, so ultrasonic park assist goes away | Fact for the data, my own knowledge for what follows |
 | Narrow camera coax, 2021 X868-2 to car X865-2 | Nothing named for a narrow camera on the 2023 or 2025 build | The HW4 computer has no narrow camera input, so the coax has nowhere to go | Fact for the data, Supposition for what follows |
 
 **Fact.** The 2021 build lists 12 ultrasonic sensor plugs, and the 2023
@@ -1233,7 +1226,6 @@ those tests has been run.
 | Mounting | Whether a September 2021 body has a stud or mount point for HW4's second nut | Unknown | No test named yet |
 | Mounting | The plate as the return path for all supply current | Supposition | Once a plate is designed, confirm a low-resistance path from the unit case to the body |
 | Cooling | What coolant lines the HW4 ports need, since none are designed | Unknown | No test named yet |
-| Cooling | Where the ports sit on each unit | Unknown | No test named yet |
 | Cooling | Whether the car's hoses reach and seal on the HW4 ports | Unknown | No test named yet |
 
 The power and adapter items are in better shape, since most of them at
@@ -1262,7 +1254,7 @@ and open on the HW4 unit means the adapter carries a terminator.
 | Adapter C | Pinout of jumper 1783315-00-A | Supposition, about 95% | Buzz it out by continuity against the cavity table before building |
 | Adapters | Every adapter wire against the pin tables | Plan | Continuity check, pin to pin, before first connection |
 
-Only six of the fourteen camera, glass, mirror and software items have a
+Only five of the twelve camera, glass, mirror and software items have a
 named test.
 
 | Area | Open item | Status | Test that settles it |
@@ -1271,13 +1263,11 @@ named test.
 | Cameras | Which Ethernet jumper fits which board link | Unknown | None named beyond the plug check |
 | Cameras | Whether the HW4 cables' far ends fit HW4 cameras and inline connectors, and their lengths suit a 2021 body | Supposition | No test named yet |
 | Cameras | Liftgate coax for an HW4 backup camera past inline X826 | Unknown | No test named yet |
-| Cameras | Whether bi-camera 1738125-00-F seats on my 2021 car's windshield mount | Unknown | No test named yet |
 | Cameras | Whether my car's B-pillar appliques take HW4 B-pillar cameras | Unknown | No test named yet |
 | Cameras | Whether my Left and Right Controllers drive the B-pillar heater pins X032-29 and X060B-7 | Unknown | No test named yet |
 | Cameras | Which repeater lamp assembly goes with HW4, and whether my car needs one at all | Unknown | No test named yet |
 | Cameras | Whether Tesla lists a Model S or X camera jumper, adapter or kit under searches that never ran | Unknown | Run those searches, such as camera, coaxial, harness camera, video and HSD |
-| Glass | Which windshield goes with HW4 (2036840-00-A or 2139465-00-A) | Unknown | Open Tesla's View Supersession links and run a VIN-specific parts lookup |
-| Mirror | Which glare shield goes with HW4 (1610353-90-D, or 1610353-99-C, which Tesla's Spanish description marks AP3) | Unknown | Open Tesla's View Supersession links and run a VIN-specific parts lookup |
+| Glass | Whether either windshield number is the HW4 design (2036840-00-A or 2139465-00-A) | Unknown | Open Tesla's View Supersession links and run a VIN-specific parts lookup |
 | Mirror | Which upper camera cover goes with HW4 (1587847-00-E or 1587847-90-B) | Unknown | Open Tesla's View Supersession links for 1587847-90-B, 1610731-00-B and 1587848-90-B |
 | Mirror | What separates mirrors 1610731-00-B and 1610731-00-G, and lower camera covers 1587848-90-B and 1587848-90-D | Unknown | The same three links |
 | Software | Whether the unit boots on supply alone, and whether Toolbox, the firmware and my paid FSD accept it | Unknown | No test named yet |
