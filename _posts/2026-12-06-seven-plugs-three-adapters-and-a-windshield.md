@@ -6,10 +6,10 @@ tags: [garage, research]
 description: "Where my HW3 to HW4 research on a 2021 Model S stands, area by area, from the computer's fit, cooling and wiring to what changes under the hood and at every camera. I've marked every claim as fact, supposition or unknown."
 ---
 
-If you own an HW3 Model S or X with paid FSD, you've probably wondered
-what an HW4 computer swap would really take. Mine is a 2021 Model S Long
-Range, built September 2021, on HW3 with paid FSD, so I've got the same
-stake. When I wrapped up [Running down the clock on
+If you own a 2021 or later Model S or X on HW3 with paid FSD, you've
+probably wondered what an HW4 computer swap would really take. Mine is a
+2021 Model S Long Range, built September 2021, on HW3 with paid FSD, so
+I've got the same stake. When I wrapped up [Running down the clock on
 HW3](/garage/running-down-the-clock-on-hw3/) in August, I said that if a
 retrofit program ever opened, you could bet I'd document every connector
 and part number. I didn't wait for one, and it turns out a Model S has a
@@ -274,7 +274,6 @@ read on December 6.
 | A2 fallback, board header | Sumitomo 6098-6212 or 6098-6885 | n/a | No listing found | Plan |
 | HW4 X149, gray | Sumitomo 6098-2769 (Tesla 1626024-01-A) | 1 | TTI, quote only, 20 week lead time, not cancellable | Part is Fact, price and supply Unknown |
 | HW4 X150, natural | Sumitomo 6098-2557 (Tesla 1626024-00-A) | 1 | Listed at Auto-Click UK, £3.25, housing only | Part is Fact, listing Supposition |
-| Second source for both HW4 plugs | Sumitomo 6099-0400 (natural) and 6099-0401 (gray) | n/a | Cut from a Model 3 or Model Y HW4 harness | Supposition, about 65% that the header is the same |
 | Male terminal, 0.64 mm | Sumitomo 8100-3623 | 8, or 10 with the resistor | Tesla pigtail 1099529-00-A, $5.00 each | Fact for part and price, Plan for quantity |
 | Male terminal, 1.5 mm, A2 cavities 1 and 11 | Sumitomo 8230-4925 | 2 | Tesla pigtail 2187342-00-A, $1.00 each | Fact for part and price, Plan for quantity |
 | Female terminal, 1.0 mm, HW4 signal cavities | Sumitomo 8100-2730 | 10 | No Tesla pigtail, no seller found | Unknown |
@@ -337,10 +336,9 @@ If the natural 6098-2557 that HW4 X150 uses enters the gray header, it
 could stand in for the gray housing (a test fit would show that), though
 I'd still be missing the terminal. My notes also suggest cutting the
 gray plug from a salvage HW4 Model S frunk harness (3486408).
-**Unknown.** Two CAN-access harnesses on xnor.shop, one for HW4 cars and
-one for the HW3 Model S, are both sold out. The listings don't say which
-connectors they use or whether they pass through at the computer, and
-asking the seller would settle it.
+**Unknown.** A CAN-access harness for HW4 cars on xnor.shop is sold out.
+The listing doesn't say which connectors it uses or whether it passes
+through at the computer, and asking the seller would settle it.
 
 **Adapter B.** The audio plugs keep their housings, which makes them
 look like the easy pair until you read the pinout. **Fact.** In Tesla's
@@ -549,10 +547,10 @@ figures without naming the computer.
 
 **Fact.** Both Model S catalogs print the same 27 rows in the 1830 Hoses
 group, and none names the car computer or a coldplate. No thermal row I
-read carries an HW or AP note, and a "coolant hose" search found nothing
-until a retry listed only other models' parts. The row that shares its
-name with the battery supply hose procedure is 1585719-00-F, at $50.00
-list price when I read the catalog on December 6.
+read carries an HW or AP note, and a "coolant hose" search returned no
+2021 or later Model S or Model X row. The row that shares its name with
+the battery supply hose procedure is 1585719-00-F, at $50.00 list price
+when I read the catalog on December 6.
 
 **Unknown.** No page says which numbers are the computer's two hoses,
 and 1585719-00-F matches only by name. My searches for "hose car
@@ -786,16 +784,14 @@ both means the Feb 2021 to May 2025 and the June 2025 Model S catalogs.
 | GNSS antenna | 1599097-00-B | $45.00 | Feb 2021 to May 2025, search row only | The manual pictures HW3 and HW4 antennas without numbers |
 
 **Fact.** No group-page row here has a note line, and Tesla's Model X
-catalogs list the two forward cameras the same way. The bi-camera is
-also in the Model 3 Jan 2024 catalog, which no page I read calls HW4
-only. Among the windshield-area procedures in Tesla's service manual,
-only the forward facing bi-camera has HW4 in its title (17221002), and
-the triple camera only comes out as part of the windshield procedures.
-The bi-camera page adds pitch verification and up to 100 miles (160 km)
-of manual driving for self-calibration. **Supposition.** The triple
-camera 1593803-00-C is probably the HW3-era part and the bi-camera
-1738125-00-F the HW4 one, going by which catalog keeps each and that HW4
-title.
+catalogs list the two forward cameras the same way. Among the
+windshield-area procedures in Tesla's service manual, only the forward
+facing bi-camera has HW4 in its title (17221002), and the triple camera
+only comes out as part of the windshield procedures. The bi-camera page
+adds pitch verification and up to 100 miles (160 km) of manual driving
+for self-calibration. **Supposition.** The triple camera 1593803-00-C is
+probably the HW3-era part and the bi-camera 1738125-00-F the HW4 one,
+going by which catalog keeps each and that HW4 title.
 
 **Fact.** Tesla's two windshield procedures (10200302 and 10200301)
 never mention HW3, HW4 or camera bracket versions. Both hold the triple
@@ -1087,60 +1083,51 @@ did HW3 list them? **Supposition.** I remember HW3 listing camera jumper
 cables under wiring and under car computer. **Fact.** The short answer
 is none that I found, since no jumper row on the searches that loaded
 names a camera or video jumper for a 2021 or later Model S or Model X.
-The only Model S camera jumper any search printed is 1127304-00-B, from
-the Feb 2012 to Mar 2016 catalog. No Model S or Model X row puts AP3,
-AP4, HW4 or Hardware 4 beside a jumper or camera cable either, though
-some Model Y camera coax rows print AP4.0. Nothing on the pages or
-searches I read adapts HW3 camera coax to an HW4 computer, and no camera
-or Autopilot retrofit kit turned up.
+No Model S or Model X row puts AP3, AP4, HW4 or Hardware 4 beside a
+jumper or camera cable either. Nothing on the pages or searches I read
+adapts HW3 camera coax to an HW4 computer, and no camera or Autopilot
+retrofit kit turned up.
 
-**Fact.** The jumper rows turned up in my searches for jumper, camera
-jumper, jumper car computer, coax, car computer, computer, AP ECU and
-windshield assembly, and on Tesla's group pages. Every page loaded on my
-second read late on December 6. Every 2021 and later Model S and Model X
-wiring, Ethernet or computer jumper row I found sits under 17
-Electrical, 1710 Harnesses, in Coax and Specialty Cables with the camera
-coax. The Feb 2021 to May 2025 Model S Car Computer group, under 21
-Infotainment, 2110 Car Computer, lists seven parts and no cable. Here
-are the jumper rows and where each is filed.
+**Fact.** The jumper rows turned up in my searches for jumper, jumper
+car computer, coax, car computer, computer and AP ECU, and on Tesla's
+group pages. My camera jumper search printed none for a 2021 or later
+Model S or Model X. Every page loaded on my second read late on December
+6. Every 2021 and later Model S and Model X wiring, Ethernet or computer
+jumper row I found sits under 17 Electrical, 1710 Harnesses, in Coax and
+Specialty Cables with the camera coax. The Feb 2021 to May 2025 Model S
+Car Computer group, under 21 Infotainment, 2110 Car Computer, lists
+seven parts and no cable. Here are the jumper rows and the catalogs that
+list each.
 
-| Part number | Description | Price | Model | Group |
-|---|---|---|---|---|
-| 1621153-00-A | JUMPER-CAR COMPUTER-FRUNK HARNESS | $20.00 | Model S Feb 2021 to May 2025 | Coax and Specialty Cables |
-| 2621153-00-A | COAX CABLE-FRUNK HARNESS-ETHERNET JUMPER A | $15.00 | Model S, both catalogs | Coax and Specialty Cables |
-| 2621153-01-A | COAX CABLE-FRUNK HARNESS-ETHERNET JUMPER B | $15.00 | Model S, both catalogs | Coax and Specialty Cables |
-| 2132209-00-A | ETHERNET JUMPER | $20.00 | Model S and Model X June 2025 | Coax and Specialty Cables |
-| 1783315-00-A | JUMPER-MEDIA CONTROL UNIT RJ45 | $31.00 | Model S and Model X, both catalogs | Coax and Specialty Cables |
-| 1533065-00-A | COAXIAL CABLE-JUMPER-HMTD MCU TO AP ECU | $5.50 | Model S, Model X and Model Y | Coax and Specialty Cables |
-| 1533065-00-A | COAXIAL CABLE-JUMPER-HMTD MCU TO AP ECU | $5.50 | Model 3 Jun 2017 to Dec 2023 | Car Computer |
-| 2609672-00-B | JUMPER-A-CAR COMPUTER-FRUNK HARNESS | $15.00 | Model X, both catalogs | Coax and Specialty Cables |
-| 2609672-01-B | JUMPER-B-CAR COMPUTER-FRUNK HARNESS | $15.00 | Model X, both catalogs | Coax and Specialty Cables |
-| 1115483-00-B | JUMPER HARNESS-VIDEO CAR COMPUTER | $7.00 | Model 3 Jun 2017 to Dec 2023 | Coax and Specialty Cables |
-| 1806516-00-B | JUMPER FOR ETHERNET CAR COMPUTER | $21.00 | Model 3 Jan 2024 and Model Y | Coax and Specialty Cables |
-| 1127304-00-B | ASSEMBLY,HARN,MDLS,JUMPER, HSD CAMERA | $9.00 | Model S Feb 2012 to Mar 2016 | Touchscreen |
+| Part number | Description | Price | Model |
+|---|---|---|---|
+| 1621153-00-A | JUMPER-CAR COMPUTER-FRUNK HARNESS | $20.00 | Model S Feb 2021 to May 2025 |
+| 2621153-00-A | COAX CABLE-FRUNK HARNESS-ETHERNET JUMPER A | $15.00 | Model S, both catalogs |
+| 2621153-01-A | COAX CABLE-FRUNK HARNESS-ETHERNET JUMPER B | $15.00 | Model S, both catalogs |
+| 2132209-00-A | ETHERNET JUMPER | $20.00 | Model S and Model X June 2025 |
+| 1783315-00-A | JUMPER-MEDIA CONTROL UNIT RJ45 | $31.00 | Model S and Model X, both catalogs |
+| 1533065-00-A | COAXIAL CABLE-JUMPER-HMTD MCU TO AP ECU | $5.50 | Model S Feb 2021 to May 2025 and Model X Mar 2021 to May 2025 |
+| 2609672-00-B | JUMPER-A-CAR COMPUTER-FRUNK HARNESS | $15.00 | Model X, both catalogs |
+| 2609672-01-B | JUMPER-B-CAR COMPUTER-FRUNK HARNESS | $15.00 | Model X, both catalogs |
 
-**Fact.** The windshield assembly search added two windshield harness
-retrofit jumpers, for the Model 3 and Model Y. The only Tesla text I
-found that ties a named jumper to HW3 is the service manual's Ethernet
-Diagnostics Retrofit (HW3 Model S only) section. Its jumper,
-1783315-00-A, has a note in the Feb 2021 to May 2025 catalog saying it
-adapts the eCall connector from 4 pin to 7 pin for cars built before Feb
-2022 with 1637790-xx-A/B/C/D car computers. Neither text mentions
-cameras. Six 16xxxxx camera coax parts carry a "Use on harness" note
-(1621152-00-A, 1609632-00-A, 1609633-00-A, 1609634-00-A, 1609635-00-A
-and 1609641-00-A), and they appear only in the Feb 2021 to May 2025
-catalog, while backup coax 1609641-00-C is in both.
+**Fact.** The only Tesla text I found that ties a named jumper to HW3 is
+the service manual's Ethernet Diagnostics Retrofit (HW3 Model S only)
+section. Its jumper, 1783315-00-A, has a note in the Feb 2021 to May
+2025 catalog saying it adapts the eCall connector from 4 pin to 7 pin
+for cars built before Feb 2022 with 1637790-xx-A/B/C/D car computers.
+Neither text mentions cameras. Six 16xxxxx camera coax parts carry a
+"Use on harness" note (1621152-00-A, 1609632-00-A, 1609633-00-A,
+1609634-00-A, 1609635-00-A and 1609641-00-A), and they appear only in
+the Feb 2021 to May 2025 catalog, while backup coax 1609641-00-C is in
+both.
 
-**Supposition.** I think that the 1533065-00-A rows are what I remember,
-since it's the only jumper part listed under both Harnesses and, in the
-Model 3 catalog, Car Computer. Its name (MCU TO AP ECU) does read like a
-link between the computer's boards. The six noted 16xxxxx cables
-probably belong to the HW3-era set. The Model X pair 2609672-00-B and
-2609672-01-B probably does the same job as the Model S 2621153 pair.
-**Unknown.** Whether my Model X unit takes the Model S jumpers isn't
-stated, so I'd confirm with Tesla parts before ordering. I can't tell
-whether late HW3 cars from 2022 already used the 26xxxxx cables, and my
-September 2021 car sits in a catalog span that lists both families.
+**Supposition.** The six noted 16xxxxx cables probably belong to the
+HW3-era set. The Model X pair 2609672-00-B and 2609672-01-B probably
+does the same job as the Model S 2621153 pair. **Unknown.** Whether my
+Model X unit takes the Model S jumpers isn't stated, so I'd confirm with
+Tesla parts before ordering. I can't tell whether late HW3 cars from
+2022 already used the 26xxxxx cables, and my September 2021 car sits in
+a catalog span that lists both families.
 
 **Unknown.** I can't say what sits under the terms I never searched,
 which are camera, coaxial and autopilot each on its own, harness camera,
@@ -1148,12 +1135,12 @@ Ethernet, MCU, video, HSD, camera cable, interior camera, cabin camera
 and fascia camera. Empty result pages proved unreliable once group pages
 started refusing me on my first read, and the June 2025 Car Computer
 group was only partly read. The test is to run those searches, plus
-searches by number for 2609672, 2621153, 1621153, 1533065, 1115483,
-1806516, 2132209, 1783315 and 1681904. **Fact.** Lists shorter than the
-25-row cap can leave parts out, since the 24-row jumper search missed
-2621153-00-A, 2621153-01-A and 1621153-00-A, which other searches
-printed. **Supposition.** Searches that hit the cap may have had more
-matching rows.
+searches by number for 2609672, 2621153, 1621153, 1533065, 2132209,
+1783315 and 1681904. **Fact.** Lists shorter than the 25-row cap can
+leave parts out, since the 24-row jumper search missed 2621153-00-A,
+2621153-01-A and 1621153-00-A, which other searches printed.
+**Supposition.** Searches that hit the cap may have had more matching
+rows.
 
 ## What has no HW4 path
 
@@ -1265,7 +1252,7 @@ and open on the HW4 unit means the adapter carries a terminator.
 | Adapters | Which CAN pairs each unit terminates | Unknown | Measure each pair on both unit headers, unpowered |
 | Adapter A | Whether my car's vehicle CAN pair carries what the unit expects on HW4 X149-12 and X149-13 | Unknown | No test named yet |
 | Adapters | Which optional wires my car has, since a North American car may have neither eCall wire | Supposition | Check the car for the eCall pair on car X455 and the emergency speaker pair on car X149 |
-| Adapters | Which connectors xnor.shop's two sold-out CAN-access harnesses use, and if they pass through at the computer | Unknown | Ask xnor.shop |
+| Adapters | Which connectors xnor.shop's sold-out HW4 CAN-access harness uses, and if it passes through at the computer | Unknown | Ask xnor.shop |
 | Adapter A | Whether a 6098-5594 male accepts the blue car X149 plug | Unknown | Compare the blue plug's key ribs and slots with the X982F plug at the center console |
 | Adapter A | Supply of the gray 6098-2769, which is quote only | Unknown | Try a natural 6098-2557 in the gray header, or cut one from a salvage HW4 Model S frunk harness (3486408) |
 | Adapter A | A seller for the ten 8100-2730 terminals | Unknown | No test named yet |
